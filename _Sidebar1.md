@@ -4,5 +4,5 @@
 
 ## Plugins
 
-[Plugin Texte](sfa )
+[Plugin Texte](Plugin-Teste)
 
