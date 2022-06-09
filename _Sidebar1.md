@@ -1,8 +1,8 @@
-#Indice
+# Indice
 
-##Seção1
+## Seção1
 
-##Plugins
+## Plugins
 
 [Plugin Texte](sfa )
 
